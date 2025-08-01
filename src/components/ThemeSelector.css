@@ -1,0 +1,109 @@
+.theme-dropdown {
+  position: relative;
+  display: inline-block;
+  z-index: 10;
+}
+
+/* .theme-btn {
+  padding: 12px 15px;
+  font-size: 15px;
+   background: linear-gradient(135deg, #6666CC, #8A2BE2);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.theme-btn:hover {
+  transform: translateY(0px) scale(1.02);
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.45),
+    0 0 40px rgba(102, 126, 234, 0.25);
+} */
+
+.theme-btn {
+  padding: 12px 15px;
+  font-size: 15px;
+  background: linear-gradient(135deg, #ff6ec4, #7873f5, #e142e6, #fa6b6b);
+  background-size: 300% 300%;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  animation: gradientShift 6s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.theme-menu {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: 180px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  padding: 8px 0;
+}
+
+.theme-option {
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-size: 14px;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.theme-option:hover {
+  background-color: #f1f1f1;
+}
+
+.theme-option.selected {
+  font-weight: bold;
+  background-color: #e6f0ff;
+}
+
+@media (max-width: 480px) {
+  .theme-dropdown {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .theme-menu {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 100%; /* or 100% if you want full width */
+    text-align: center;
+  }
+
+  .theme-option {
+    text-align: center;
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+
+  .theme-btn {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+}

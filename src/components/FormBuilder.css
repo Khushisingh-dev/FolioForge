@@ -1,0 +1,273 @@
+body {
+  background: #edf2f7;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: visible;
+}
+
+.form-builder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  min-height: 100vh;
+  margin-top: -80px;
+  flex-direction: column;
+}
+
+.form-builder-inner {
+  background: white;
+  width: 90%;
+  max-width: 1100px;
+  border-radius: 15px;
+  padding: 40px 50px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.form-header {
+  margin-bottom: 12px;
+}
+
+.form-row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  min-width: 250px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #444;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+  font-size: 14px;
+  transition: border-color 0.2s;
+  font-family: "Inter", sans-serif;
+  gap: 12px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.45),
+    0 0 40px rgba(102, 126, 234, 0.25);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.education-fields,
+.project-fields {
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.education-fields input,
+.project-fields input {
+  margin-right: 30px;
+}
+
+.education-fields h4,
+.project-fields h4 {
+  margin-top: 0;
+  color: #2a88e6;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.remove-btn {
+  padding: 12px 15px;
+  font-size: 14px;
+  background-color: #ff2f2f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.remove-btn:hover {
+  box-shadow: 0 0 20px rgba(234, 102, 102, 0.45),
+    0 0 40px rgba(234, 102, 102, 0.25);
+}
+
+.add-btn {
+  padding: 12px 15px;
+  font-size: 14px;
+  background-color: #6666CC;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.add-btn:hover {
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.45),
+    0 0 40px rgba(102, 126, 234, 0.25);
+  background-color: #3939e7;
+  transform: translateY(0px) scale(1.02);
+}
+
+.preview-btn {
+  padding: 12px 15px;
+  font-size: 15px;
+  background-color: #6666CC;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.preview-btn:hover {
+  transform: translateY(0px) scale(1.02);
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.45),
+    0 0 40px rgba(102, 126, 234, 0.25);
+}
+
+.form-builder-inner::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: -12px;
+}
+
+.form-header h3 {
+  margin-top: 16px;
+  font-size: 1.85rem;
+  font-family: "Space Grotesk", sans-serif;
+  text-align: center;
+}
+
+.hidden-file-input {
+  display: none;
+}
+
+.custom-file-input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+  font-size: 14px;
+  transition: border-color 0.2s;
+  font-family: "Inter", sans-serif;
+  gap: 12px;
+  color: #333;
+}
+
+.custom-file-input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.45),
+    0 0 40px rgba(102, 126, 234, 0.25);
+}
+
+@media (max-width: 480px) {
+  .form-builder-inner {
+    padding: 25px 20px;
+  }
+
+  .form-header h3 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .form-group {
+    min-width: unset;
+    width: 100%;
+    align-items: center;
+  }
+
+  .form-group label {
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .custom-file-input {
+    font-size: 13px;
+    padding: 10px 12px;
+    width: 95%;
+  }
+
+  .add-btn,
+  .preview-btn {
+    font-size: 13px;
+    padding: 10px 12px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+ .education-fields,
+  .project-fields {
+    padding: 15px;
+  }
+
+   .education-fields input,
+  .project-fields input {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 14px;
+    padding: 10px;
+    margin: 8px 0;
+  }
+
+  .remove-btn {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+   
+  .form-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .theme-selector.wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+}
